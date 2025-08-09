@@ -1,8 +1,8 @@
 class SdkCli < Formula
   desc "CLI tools for installing and managing BioCatch SDK packages"
   homepage "https://github.com/biocatchltd/sdk-cli"
-  url "https://github.com/biocatchltd/sdk-cli/archive/0.0.0.tar.gz"
-  sha256 "ec72b6022c27785f4e1c0bed9206b506339bead8f548791e48df797f2b8f3e20"
+  url "https://github.com/biocatchltd/sdk-cli/archive/1.0.0.tar.gz"
+  sha256 "5fd19fd6aeaa6c9cacd32cc98a5fa9f32e43ccbd343a8bd80807ea64ba9bf59e"
   license "MIT"
 
   depends_on "node"
